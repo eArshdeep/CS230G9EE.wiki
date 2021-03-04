@@ -13,6 +13,8 @@ Our three guiding questions are:
 * Who are intimidated by the website process and need help getting out there? 
 * How will we help these people?
 
+## External Opportunities
+
 ## Team
 
 **Arshdeep Padda** is a graduate of Computer Science from the University of California, East Bay. He attained his degree in 2020, focusing on system programming and software architecture. Arshdeep brings considerable architectural background to developing and organizing Webly’s many sophisticated independent services. Arshdeep is thoughtful, methodical, and rigorous in his designs, allowing from efficient, maintainable, and extensible systems. Arshdeep believes Webly services should be able to impact both developers and customers alike and wants to provide technology that developers can appreciate and customers can understand and leverage in their business applications.
@@ -32,3 +34,5 @@ As for milestones, we will determine that based on the number of active websites
 ## Slogan
 
 Develop quick and easy with Webly.
+
+## Services Provided and Offered
