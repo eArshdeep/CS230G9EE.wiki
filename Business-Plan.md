@@ -17,13 +17,63 @@ Our three guiding questions are:
 
 ## Team
 
-**Arshdeep Padda** is a student of Computer Science at the University of California, East Bay. He seeks to attain his degree in 2022, focusing on system programming and software architecture. Arshdeep brings considerable architectural background to developing and organizing Webly’s many sophisticated independent services. Arshdeep is thoughtful, methodical, and rigorous in his designs, allowing for efficient, maintainable, and extensible systems. Arshdeep believes Webly services should be able to impact both developers and customers alike and wants to provide technology that developers can appreciate and customers can understand and leverage in their business applications.
-
-**Michael RaLussa** is a student of Computer Science at the University of California, East Bay. Michael has focused himself on applications of web development and maintaining open source projects and holds certifications from SVCTE in web development and related technologies. Michael has come to appreciate well-made tools for programming projects and uses many community-made tools for his work in video game modding. He has a focus on developing accurate tools to be used for easy development and contributes as a community leader for the Open Source Project Wabbajack, which assists users in modifying their video games easier. Michael fully believes in Open Source projects and believes that all projects should be open for the world to see and contribute to, so we can work together, and also keep each other safe.
-
-**Anshul Gupta** is a student of Computer Science at the University of California, East Bay. He looks to attain his degree focusing on software engineering. Anshul is one of the notable engineers at Webly, helping drive development and production of Webly services. He is critical in his approach to problem-solving and obsessed with the details. Anshul is a team player and helps manage the development team at Webly, directing developer efforts to produce meaningful work. Anshul believes that thoughtful software can have a revolutionary impact of consumers and business alike.
-
-**Gurleen Bath** is a student of Computer Science at the University of California, East Bay. She looks to graduate in 2024, focusing on software engineering and quality assurance. Gurleen leads the quality assurance efforts at Webly, ensuring all produced software meets a rigorous standard before being integrated into production services. Gurleen is extremely methodical in her efforts, and customer oriented. Gurleen believes that rigorous testing of software must be done to ensure only a positive impact is left on customers and users, removing some of the frustrations that often arise with technology.
+<table>
+    <tr>
+        <td width="300px">
+            <img src="https://github.com/eArshdeep/CS230G9EE/blob/main/imgs/apad.jpg?raw=true" alt="profile_arshdeep" width="300" />
+        </td>
+        <td>
+            <b>Arshdeep Padda</b> is a student of Computer Science at the University of California, East Bay. He seeks to
+            attain his degree in 2022, focusing on system programming and software architecture. Arshdeep brings
+            considerable architectural background to developing and organizing Webly’s many sophisticated independent
+            services. Arshdeep is thoughtful, methodical, and rigorous in his designs, allowing for efficient,
+            maintainable, and extensible systems. Arshdeep believes Webly services should be able to impact both
+            developers and customers alike and wants to provide technology that developers can appreciate and customers
+            can understand and leverage in their business applications.
+        </td>
+    </tr>
+    <tr>
+        <td width="300px">
+            <img src="https://github.com/eArshdeep/CS230G9EE/blob/main/imgs/mlar.jpg?raw=true" alt="profile_michael" width="300" />
+        </td>
+        <td>
+            <b>Michael RaLussa</b> is a student of Computer Science at the University of California, East Bay. Michael has
+            focused himself on applications of web development and maintaining open source projects and holds
+            certifications from SVCTE in web development and related technologies. Michael has come to appreciate
+            well-made tools for programming projects and uses many community-made tools for his work in video game
+            modding. He has a focus on developing accurate tools to be used for easy development and contributes as a
+            community leader for the Open Source Project Wabbajack, which assists users in modifying their video games
+            easier. Michael fully believes in Open Source projects and believes that all projects should be open for the
+            world to see and contribute to, so we can work together, and also keep each other safe.
+        </td>
+    </tr>
+    <tr>
+        <td width="300px">
+            <img src="https://github.com/eArshdeep/CS230G9EE/blob/main/imgs/agup.JPG?raw=true" alt="profile_anshul" width="300" />
+        </td>
+        <td>
+            <b>Anshul Gupta</b> is a student of Computer Science at the University of California, East Bay. He looks to attain
+            his degree focusing on software engineering. Anshul is one of the notable engineers at Webly, helping drive
+            development and production of Webly services. He is critical in his approach to problem-solving and obsessed
+            with the details. Anshul is a team player and helps manage the development team at Webly, directing
+            developer efforts to produce meaningful work. Anshul believes that thoughtful software can have a
+            revolutionary impact of consumers and business alike.
+        </td>
+    </tr>
+    <tr>
+        <td width="300px">
+            <img src="https://github.com/eArshdeep/CS230G9EE/blob/main/imgs/gbat.jpeg?raw=true" alt="profile_gurleen" width="300" />
+        </td>
+        <td>
+            <b>Gurleen Bath</b> is a student of Computer Science at the University of California, East Bay. She looks to
+            graduate in 2024, focusing on software engineering and quality assurance. Gurleen leads the quality
+            assurance efforts at Webly, ensuring all produced software meets a rigorous standard before being integrated
+            into production services. Gurleen is extremely methodical in her efforts, and customer oriented. Gurleen
+            believes that rigorous testing of software must be done to ensure only a positive impact is left on
+            customers and users, removing some of the frustrations that often arise with technology.
+        </td>
+    </tr>
+</table>
 
 ## Strategy
 
