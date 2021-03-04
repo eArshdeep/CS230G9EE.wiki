@@ -5,5 +5,6 @@ We want Webly to be recognized as a company to help ensure that people don’t h
 4. Not straying off to the wrong path 
 5. Ensure integrity with the customer’s 
 6. Have fun with the work 
+
 Personally commit with the customer 
 Cores values such as these gives employees hope that we could improve and strive for improvement towards developing. If we as employees stray from these core values that we set up, we would not be able to create trust worthy connections and not have fun with our work. Being seen as a respectable company and help make top quality websites for business is what Webly strives for. 
