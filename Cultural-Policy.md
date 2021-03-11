@@ -7,11 +7,11 @@ We want to be thought of as bridging technical the gap for those what need a web
 Webly strives to focus on customer needs, and readapt our efforts based on customer feedback and pain points. We want to make the website creation, maintenance, and hosting as simple and coherent of a process as possible for our customers, and ensure both quality, reliability, and efficiency for our customers' ideas. At the moment we are a small team at Webly, with passion to constantly improve and help improve the quality of our websites.
 
 Core values we believe in are:
-1. We are open to improvement 
-2. We respect each individual
-3. Not straying off to the wrong path 
-4. Ensure integrity with the customer’s 
-5. Have fun with the work 
+1. We are open to improvement and new ideas
+2. We respect every individual
+3. Not straying off the path of helpfulness and service 
+4. Integrity in everything we do 
+5. Have fun with the work, and make sure our customers enjoy their time with us as well
 
 We look to assert the following values as an organization:
 
@@ -21,8 +21,8 @@ We look to assert the following values as an organization:
 - Flexibility and intercompatibility, we hate tools that are useful but don't play nice with others. We strive to make are tools as flexible as possible, where applicable, so that using our services doesn't render our customers unable to interplay them with existing industry tools.
 - Honesty, because we couldn't really find a situation where we could find a reason to justify not having it.
 
-Personally commit with the customer 
-Cores values such as these gives employees hope that we could improve and strive for improvement towards developing. If we as employees stray from these core values that we set up, we would not be able to create trust worthy connections and not have fun with our work. Being seen as a respectable company and help make top quality websites for business is what Webly strives for. 
+
+Core values such as these gives us at Webly the structure that we need to improve our product and company over time, never stopping in our journey to assist those who need us. If we as a company stray from these core values that we set up, we would not be able to create trustworthy connections with our customers, or provide the tools necessary to our customers. Being a respectable company that helps all of our users make top quality websites for business is what Webly strives for. 
 
 
 ## Motivation
