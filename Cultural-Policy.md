@@ -22,10 +22,12 @@ We look to assert the following values as an organization:
 - Honesty, because we couldn't really find a situation where we could find a reason to justify not having it.
 
 
-Core values such as these gives us at Webly the structure that we need to improve our product and company over time, never stopping in our journey to assist those who need us. If we as a company stray from these core values that we set up, we would not be able to create trustworthy connections with our customers, or provide the tools necessary to our customers. Being a respectable company that helps all of our users make top quality websites for business is what Webly strives for. 
+Core values such as these give us at Webly the structure that we need to improve our product and company over time, never stopping in our journey to assist those who need us. If we as a company stray from these core values that we set up, we would not be able to create trustworthy connections with our customers or provide the tools necessary to our customers. Being a respectable company that helps all of our users make top-quality websites for business is what Webly strives for. 
 
 
 ## Motivation
+We at Webly always wonder what keeps us motivated when building websites for our clients. Why do we help shorten the demand for websites domain? As a team, we want to improve our skills through countless experiences and working with different companies to see their unique viewpoint and vision. In doing so, we can set our own personal goals on what we want to achieve and how it will help Webly improve. Being able to compete with other big well-known competitors is another motivational factor for us to keep giving out the best work out there. Working at Webly helps us better sharpen our skills with the competition from our competitor, not straying from our company’s Core policies, and being able to provide our clients with their ideal custom domain is what we make enjoy working at Webly. While loving the company, we as well as develop the fears of not being able to have a proper startup, tarnishing Webly’s image, or even worse shutting down. But these fears a just an illusion that keeps us from achieving our true potential and the ideal image we strive for.  
+
 
 ## Summary
 
