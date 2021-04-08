@@ -47,7 +47,7 @@ In the initial year of our company, we are planning to give our clients some fre
             <img src="https://github.com/eArshdeep/CS230G9EE/blob/main/imgs/mlar.jpg?raw=true" alt="profile_michael" width="300" />
         </td>
         <td>
-            <b>Michael RaLussa</b> is a student of Computer Science at the University of California, East Bay. Michael has
+            <b>Michael LaRussa</b> is a student of Computer Science at the University of California, East Bay. Michael has
             focused himself on applications of web development and maintaining open source projects and holds
             certifications from SVCTE in web development and related technologies. Michael has come to appreciate
             well-made tools for programming projects and uses many community-made tools for his work in video game
