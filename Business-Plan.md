@@ -15,6 +15,16 @@ Our three guiding questions are:
 
 ## External Opportunities
 
+In the initial year of our company, we are planning to give our clients some free services such as providing them with a free subdomain or domain name. We are also planning to do advertising and partnering with host providers. Some ideas to grow our company are as following: 
+1. Free domains, or rather, subdomains. We can provide free subdomains for customer use, so customers that don't want to purchase their own domain can get a free one from us. Since this is a subdomain, it will still be our domain. And so, whenever that domain is shared, it will have our domain and name in it, advertising that that site uses our service. You should look into subdomains if you don't already know, but in essence, they will look something like customerdomainname.weblybuilder.io for us.
+
+2. We can generate further exposure by requiring a "Built with Webly" watermark in the footer or header of websites created using the free plan of Webly. Meaning, if customers want a free website, we can advertising out of it.
+
+3. Market through and partner with domain registrars, so that customers who purchase domains via these domain registrars can be advertised to and linked to us during their purchase. We will have to find domain registrars who don't already provide this service themselves, or aren't exclusively partnered with someone else already. This way, when a customer purchases a domain, they can be recommended to a hosting service and website builder since this can be the perfect person to market our service to.
+
+4. Partner with hosting providers, to link to our service, so those that reserve a computer machine can use our service to generate a website and code to be served on their server instance.
+
+
 ## Team
 
 <table>
@@ -117,14 +127,3 @@ The premium plan includes:
 * Product listings, flexible payments, flexible shipping options.
 * Track orders, when a new order is placed.
 * Unlimited email responses, compose and send emails to your customers directly from your dashboard.
-
-## External Opportunities 
-In the initial year of our company, we are planning to give our clients some free services such as providing them with a free subdomain or domain name. We are also planning to do advertising and partnering with host providers. Some ideas to grow our company are as following: 
-1. Free domains, or rather, subdomains. We can provide free subdomains for customer use, so customers that don't want to purchase their own domain can get a free one from us. Since this is a subdomain, it will still be our domain. And so, whenever that domain is shared, it will have our domain and name in it, advertising that that site uses our service. You should look into subdomains if you don't already know, but in essence, they will look something like customerdomainname.weblybuilder.io for us.
-
-2. We can generate further exposure by requiring a "Built with Webly" watermark in the footer or header of websites created using the free plan of Webly. Meaning, if customers want a free website, we can advertising out of it.
-
-3. Market through and partner with domain registrars, so that customers who purchase domains via these domain registrars can be advertised to and linked to us during their purchase. We will have to find domain registrars who don't already provide this service themselves, or aren't exclusively partnered with someone else already. This way, when a customer purchases a domain, they can be recommended to a hosting service and website builder since this can be the perfect person to market our service to.
-
-4. Partner with hosting providers, to link to our service, so those that reserve a computer machine can use our service to generate a website and code to be served on their server instance.
-
