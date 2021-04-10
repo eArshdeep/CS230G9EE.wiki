@@ -11,8 +11,31 @@ We look to assert the following values as an organization:
 - Honesty, because we couldn't really find a situation where we could find a reason to justify not having it.
 
 
-Core values such as these give us at Webly the structure that we need to improve our product and company over time, never stopping in our journey to assist those who need us. If we as a company stray from these core values that we set up, we would not be able to create trustworthy connections with our customers or provide the tools necessary to our customers. Being a respectable company that helps all of our users make top-quality websites for business is what Webly strives for. 
+Core values such as these give us at Webly the structure that we need to improve our product and company over time, never stopping in our journey to assist those who need us. If we as a company stray from these core values that we set up, we would not be able to create trustworthy connections with our customers or provide the tools necessary to our customers. Being a respectable company that helps all of our users make top-quality websites for business is what Webly strives for.
 
+## Ethics
+
+**Be fair to customers of all sizes and scales**
+
+We began Webly with the intention of bringing website creation to those who otherwise lacked the knowledge to do so, and to help them use websites to realize or express their ideas. We believe it is paramount to our founding intent to value the business of small-scale customers as much as our large-scale customers to remain true to this intent. We look to ensure that the voices and interests of all customers, big and small, are heard, and that smaller businesses and customers do not become second-class citizens in our business model.
+
+**Uphold a standard of excellence and reliability in our systems and offerings**
+
+Businesses, large and small, looking to rely on us for their livelihood must have our promise that any service or product we offer will be built to the highest standards of quality, reliability, and stability. We will never settle for producing half-baked products, or mediocre uptime, knowing that the work we do is heavily relied upon by our customers to conduct their own business, and that we are an essential part of their operation that they cannot afford to fail, and should not have to worry about failing.
+
+**Be responsible developers and representatives of computing and the web**
+
+To our customers and their businesses, we hope to be the source they turn to in order to meet their web development needs. As practitioners of computing and web technologies, we believe it is paramount that we represent fair and beneficial principles of web development in the work that we do, the education we provide, as well the services and products we offer. This means expressing proper security and privacy principles and philosophies in the work that we do and the education that we provide. As such, we look to help develop the web we want to see in the world, and that means not standing for poor security practices or invasive privacy features in the work we do or in what we preach.
+
+This entails that we are also responsible for the web, and computing as a whole. We pledge not to introduce unethical or questionable practices that we believe would hurt the web as a whole, and to be responsible stewards of the web. The web, being our livelihood and platform of discourse and commerce, falls upon us all to help maintain, keep healthy, and to ensure that we do not poison it in the pursuit of business and profit.
+
+**Work at every step to help our customers**
+
+Our ideals are deeply aligned with helping our customers reach their audiences and voice themselves on the web by creating a home for themselves on the world wide web. For this reason, we look to ask ourselves at each stage what our efforts are doing to accomplish this end and ask how we can be of further benefit to our customers in their respective endeavors.
+
+**Be accountable and open**
+
+In our pursuit of helping our customers realize their web based goals, we believe it is paramount that we be open, transparent, and honest with our customers in all dealings and communications. That means communicating honestly, often, clearly and concisely, and disclosing everything we think our customers need to know to foster a healthy relationship.
 
 ## Board
 
