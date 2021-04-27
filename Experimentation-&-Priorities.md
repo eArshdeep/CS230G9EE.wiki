@@ -2,17 +2,18 @@
 
 ## 4a: Experimentation and Testing
 
-Goal 1: Development of and completion of Webly’s Web Builder. Web Builder allows for easy drag and drop creation of web page interfaces, design, and interactive functionality. This includes:
-Dragging and dropping web components, such as:
-Headers, footers, column layouts, cards, forms, in-page navigation anchors
-Adding content, such as:
-Images, galleries, video, social media links and embeddings, text
-Interactivity, such as:
-Hover effects, smooth scrolling
-Functionality, such as:
-Single page and multi-page navigation
-Contact forms
-Social media sharing and feed widgets
+**Goal 1**: Development of and completion of Webly’s Web Builder. Web Builder allows for easy drag and drop creation of web page interfaces, design, and interactive functionality. This includes:
+
+- Dragging and dropping web components, such as:
+- Headers, footers, column layouts, cards, forms, in-page navigation anchors
+- Adding content, such as:
+- Images, galleries, video, social media links and embeddings, text
+- Interactivity, such as:
+- Hover effects, smooth scrolling
+- Functionality, such as:
+- Single page and multi-page navigation
+- Contact forms
+- Social media sharing and feed widgets
 
 This is the core product, where it all starts. This step primarily requires front-end developers capable of designing a complex web builder interface, with strong understanding of how to both develop a complex interface, but also how to translate our drag and drop approach into meaningful production code that underpins the finished customer product.
 
@@ -21,18 +22,26 @@ For this purpose, we will consider the use of Google’s Angular framework, for 
 Once we have this product finished, we move onto Goal 2. Where Goal 1 describes a web application product that allows users to drag and drop web components to create production ready web pages, Goal 2 allows users to push this production code to a compute unit and set up a domain that points to that server.
 
 Further experiments and milestones here include:
-[1] To first have designed a set of curated templates and a kitchen sink of individual components, and to ensure our designs and components are able to resize to various dynamic viewports
-[2] Building a rich visual editor with drag and drop support
-[3] Rendering the working webpage within the builder interface
-[4] Translating dragged in components into a working tree of code that is the working code for the customer’s product
+
+1. To first have designed a set of curated templates and a kitchen sink of individual components, and to ensure our designs and components are able to resize to various dynamic viewports
+
+2. Building a rich visual editor with drag and drop support
+
+3. Rendering the working webpage within the builder interface
+
+4. Translating dragged in components into a working tree of code that is the working code for the customer’s product
 
 Approaches to above include:
-[1] This is a trivial web development discipline, including building of webpage templates and components, including ones that dynamically resize, is not novel to web developers
-[2] We will explore the use of HTML5’s Drag and Drop API as a potential solution to this interface challenge. We will also consider open-source Javascript libraries that facilitate drag and drop functionality, such as draggable and Angular Material’s Drag and Drop.
-[3] We will explore using local iframes to render the working code the customer is building, and update the tree and iframe as changes are made.
-[4] We will attempt to approach this by maintaining the HTML/CSS/JS code for the working product and individual components, and when components are added or removed, update the working code tree as needed, in the appropriate position. Components will have to be written in a manner, particularly with respect to their CSS and JS, so that individual components can be hot swapped in and out, without causing styling conflict with parent and sibling components (by making sure the components are well encapsulated and stackable).
 
-Goal 2: Orchestrate a hosting infrastructure to host customers’ static web pages, as well as provide backends for certain Webly Widgets, such as email contact forms that customers can drag and drop into their creations, with backend functionality hosted by us.
+1. This is a trivial web development discipline, including building of webpage templates and components, including ones that dynamically resize, is not novel to web developers
+
+2. We will explore the use of HTML5’s Drag and Drop API as a potential solution to this interface challenge. We will also consider open-source Javascript libraries that facilitate drag and drop functionality, such as draggable and Angular Material’s Drag and Drop.
+
+3. We will explore using local iframes to render the working code the customer is building, and update the tree and iframe as changes are made.
+
+4. We will attempt to approach this by maintaining the HTML/CSS/JS code for the working product and individual components, and when components are added or removed, update the working code tree as needed, in the appropriate position. Components will have to be written in a manner, particularly with respect to their CSS and JS, so that individual components can be hot swapped in and out, without causing styling conflict with parent and sibling components (by making sure the components are well encapsulated and stackable).
+
+**Goal 2**: Orchestrate a hosting infrastructure to host customers’ static web pages, as well as provide backends for certain Webly Widgets, such as email contact forms that customers can drag and drop into their creations, with backend functionality hosted by us.
 
 This is a two-pronged approach. The first is to set up a hosting infrastructure, possibly with cloud providers such as AWS or Azure as our service provider, to create instances on our compute provider where we can push our customers' websites into. Second, a portal where we can provide customers with subdomains on our owned domains, and allow them to set up DNS records to point to that instance.
 
