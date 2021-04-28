@@ -96,7 +96,7 @@ As for milestones, we will determine that based on the number of active websites
 Develop quick and easy with Webly.
 
 ## Services Provided and Offered
-After first year of using our company, we decided to divide the need of our clients into three categories. First category is using our services for basic use, second category is using webly for personal use, and third category is professional use.
+After managing our company for a year, we decided to divide the need of our clients into three categories. First category is using our services for basic use, second category is using webly for personal use, and third category is professional use.
 
 ***
 1. If a client decides to use our services for basic use, they don't need to pay any amount of money and they are provided with some basic services for free.
