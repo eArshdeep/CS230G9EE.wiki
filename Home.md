@@ -1,5 +1,7 @@
 # Home
 
+Video Presentation: [https://youtu.be/Dx0ljJVOC1g](https://youtu.be/Dx0ljJVOC1g)
+
 ## Table of Contents
 
 * [Business Plan](Business-Plan)
