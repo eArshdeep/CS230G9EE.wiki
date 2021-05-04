@@ -1,10 +1,10 @@
 # Home
 
-Video Presentation: [https://youtu.be/Dx0ljJVOC1g](https://youtu.be/Dx0ljJVOC1g)
+[Video Presentation](https://www.youtube.com/watch?v=Dx0ljJVOC1g)
 
 ## Table of Contents
 
-* [Business Plan](Business-Plan)
-* [Cultural Policy](Cultural-Policy)
-* [Ethics Policy](Ethics-Policy)
-* [Experimentation & Priorities](Experimentation-&-Priorities)
+1. [Business Plan](Business-Plan)
+2. [Cultural Policy](Cultural-Policy)
+3. [Ethics Policy](Ethics-Policy)
+4. [Experimentation & Priorities](Experimentation-&-Priorities)
